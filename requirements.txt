@@ -1,6 +1,7 @@
-treamlit
+streamlit
 pandas
 numpy
 matplotlib
 seaborn
 plotly
+scikit-learn
